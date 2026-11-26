@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36908.2 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MvcMovie", "MvcMovie\MvcMovie.csproj", "{AAF10D66-3906-43BE-9A5E-0B70D90FF66E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MvcMovie", "MvcMovie\MvcMovie.csproj", "{BF68905A-FCE4-4565-8EF4-655EE7A27124}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,15 +11,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{AAF10D66-3906-43BE-9A5E-0B70D90FF66E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{AAF10D66-3906-43BE-9A5E-0B70D90FF66E}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{AAF10D66-3906-43BE-9A5E-0B70D90FF66E}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{AAF10D66-3906-43BE-9A5E-0B70D90FF66E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF68905A-FCE4-4565-8EF4-655EE7A27124}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF68905A-FCE4-4565-8EF4-655EE7A27124}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF68905A-FCE4-4565-8EF4-655EE7A27124}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF68905A-FCE4-4565-8EF4-655EE7A27124}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {997F2704-7518-4590-BABF-B96692ABB78E}
+		SolutionGuid = {D2FF193A-9081-4112-AAE2-5A43550CEF70}
 	EndGlobalSection
 EndGlobal
